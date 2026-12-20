@@ -23,3 +23,8 @@ A low-cost hardware system to protect transformers from overheating damage.
 
 ## Why This Project?
 Transformer overheating can burn windings and cause huge loss. This low-cost system detects heat early and cuts supply automatically, without any coding.
+### Features
+- Real-time temperature monitoring
+- Overheat alert + auto cutoff
+- Transformer life penchuthundi
+- Low cost, easy to install
